@@ -1,13 +1,13 @@
-- Implementing
-    - On SiteGenesis
-    - On SFRA
+- [Implementing](Configuring)
+    - [On SiteGenesis](Configuring)
+    - [On SFRA](Configuring)
 - Getting Started
-- Configuring
+- [Configuring](Configuring)
 - Features
-    - Variations (Configurable Products)
-    - Add to Cart  (Unsupported)
-    - Supplier Cost & Inventory Level  (Unsupported)
-    - Restore Cart Link  (Unsupported)
-    - Ratings & Reviews
-    - Multi Currency (Unsupported)
-    - Marketing permission and GDPR compatibility
+    - [Variations (Configurable Products)](Variations-(Configurable-Products))
+    - [Add to Cart  (Unsupported)](Add-to-Cart)](Supplier-Cost-&-Inventory-Level)
+    - [Supplier Cost & Inventory Level  (Unsupported)
+    - [Restore Cart Link  (Unsupported)](Restore-Cart-Link)
+    - [Ratings & Reviews](Ratings-&-Reviews)
+    - [Multi Currency (Unsupported)](Multi-Currency-(Exchange-Rates))
+    - [Marketing permission and GDPR compatibility](Marketing-permission-and-GDPR-compatibility)
