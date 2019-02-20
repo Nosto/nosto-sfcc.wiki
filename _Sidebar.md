@@ -1,7 +1,6 @@
 - [Implementing](Configuring)
     - [On SiteGenesis](Configuring)
     - [On SFRA](Configuring)
-- Getting Started
 - [Configuring](Configuring)
 - Features
     - [Variations (Configurable Products)](Variations-(Configurable-Products))
