@@ -1,0 +1,13 @@
+- Implementing
+    - On SiteGenesis
+    - On SFRA
+- Getting Started
+- Configuring
+- Features
+    - Variations (Configurable Products)
+    - Add to Cart  (Unsupported)
+    - Supplier Cost & Inventory Level  (Unsupported)
+    - Restore Cart Link  (Unsupported)
+    - Ratings & Reviews
+    - Multi Currency (Unsupported)
+    - Marketing permission and GDPR compatibility
