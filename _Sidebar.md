@@ -5,7 +5,7 @@
 - Features
     - [Variations (Configurable Products)](Variations-(Configurable-Products))
     - [Add to Cart  (Unsupported)](Add-to-Cart)](Supplier-Cost-&-Inventory-Level)
-    - [Supplier Cost & Inventory Level  (Unsupported)
+    - [Supplier Cost & Inventory Level (Unsupported)](Supplier-Cost-&-Inventory-Level)
     - [Restore Cart Link  (Unsupported)](Restore-Cart-Link)
     - [Ratings & Reviews](Ratings-&-Reviews)
     - [Multi Currency (Unsupported)](Multi-Currency-(Exchange-Rates))
