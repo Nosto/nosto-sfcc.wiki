@@ -12,7 +12,7 @@ Path: `SiteGenesis_core/cartridge/templates/default/components/header/htmlhead.i
 ![image](https://user-images.githubusercontent.com/15191701/53884422-385b0400-4024-11e9-91d6-ea9b06ca0a0d.png)
 
 ### pt_storefront.isml
-Adds the page type tagging to the home page / front page of a store. 
+Adds page type tagging to the home page / front page of a store. 
 
 Path: `SiteGenesis_core/cartridge/templates/default/content/home/pt_storefront.isml`
 
