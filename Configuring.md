@@ -1,0 +1,36 @@
+# Site configuration
+
+## Custom Preferences
+Custom Preferences (Merchant Tools > Site Preferences > Custom Preferences) are used for configuring Nosto accounts and product attribute mapping.
+
+![sandbox_ _refarch_ _business_manager](https://user-images.githubusercontent.com/15191701/53867965-99bbac80-3ffd-11e9-80d8-a8b878eeaab0.png)
+
+From the configuration page you can enable / disable Nosto, map locales to Nosto accounts and define the product attribute mapping. 
+
+![sandbox_ _nosto_settings_ _business_manager](https://user-images.githubusercontent.com/15191701/53871401-dd65e480-4004-11e9-8dd5-1a0b69192b46.png)
+
+#### Enable Nosto tagging
+This site preference is to enable/ disable Nosto functionality at a site level
+
+#### Nosto Script link
+Here you will configure Nosto account (or Nosto script source) for each locale. Please note that each site and each locale inside a site must have separate Nosto account.
+
+You will map the locale to a Nosto script source in JSON format. Locale is the key and the script source. If you would for example have two locales (en_US and en_GB) you would need two Nosto account (example-nosto-1, example-nosto-2). The JSON would then be 
+
+```json
+{
+  "en_US": "<script src='//connect.nosto.com/include/example-nosto-1' async></script>",
+  "en_GB": "<script src='//connect.nosto.com/include/example-nosto-2' async></script>"
+}
+```
+
+#### Nosto Product attribute configuration
+This preference contains product attributes and mapping to Nosto product tagging. In practice the key is the field in Nosto product tagging and the value is corresponding field in Salesforce Commerce Cloud product object.    
+
+```json
+{
+  "description": "longDescription",
+  "brand": "brand",
+  "rating_value": "custom.ratingValue"
+}
+```
