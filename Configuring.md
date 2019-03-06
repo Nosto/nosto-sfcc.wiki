@@ -34,3 +34,13 @@ This preference contains product attributes and mapping to Nosto product tagging
   "rating_value": "custom.ratingValue"
 }
 ```
+
+## Nosto Brand Configuration (Category Level)
+This setting is used for configuring the brand for Nosto product tagging. In other words, which category should be used a product brand in Nosto recommendations. 
+
+Navigate to the targeted catalog (Merchant Tools > Products and Catalogs > Catalogs) and click on it to open it in edit mode. You can see setting "Is Nosto Brand" under Nosto sections of the category edit view.
+
+![sandbox_ _refarch_ _business_manager](https://user-images.githubusercontent.com/15191701/53877107-f4aacf00-4010-11e9-96ac-da5a918c4071.png)
+
+
+
