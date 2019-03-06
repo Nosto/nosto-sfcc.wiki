@@ -67,3 +67,44 @@ Path: `SiteGenesis_core/cartridge/templates/default/product/pt_productdetails.is
 
 ![image](https://user-images.githubusercontent.com/15191701/53884977-5e34d880-4025-11e9-90c7-42e43fb4d446.png)
 
+### pt_categorylanding.isml
+Adds category tagging into category pages. 
+
+Path: `SiteGenesis_core/cartridge/templates/default/search/pt_categorylanding.isml` 
+
+``` 
+<isscript>
+    var nostoHelper = require('int_nosto/cartridge/scripts/helpers/nostoHelper').getNostoHelper();
+</isscript>
+<isprint value="${nostoHelper.getCategoryTags(pdict.CurrentHttpParameterMap.cgid)}" encoding="off"/>
+``` 
+
+![image](https://user-images.githubusercontent.com/15191701/53885184-c4216000-4025-11e9-870b-5d3ab29c8b28.png)
+
+### pt_productsearchresult.isml 
+Adds category tagging to search results page.  
+
+Path: `SiteGenesis_core/cartridge/templates/default/search/pt_productsearchresult.isml`
+
+``` 
+<isscript>
+    var nostoHelper = require('int_nosto/cartridge/scripts/helpers/nostoHelper').getNostoHelper();
+</isscript>
+<isprint value="${nostoHelper.getCategoryTags(pdict.CurrentHttpParameterMap.cgid)}" encoding="off"/>
+```
+
+![image](https://user-images.githubusercontent.com/15191701/53885253-ec10c380-4025-11e9-95a8-9bb6a9945d12.png)
+
+### pt_orderconfirmation.isml
+Adds order tagging to order confirmation page. 
+
+Path: `SiteGenesis_core/cartridge/templates/default/checkout/pt_orderconfirmation.isml`
+
+```
+<isscript>
+    var nostoHelper = require('int_nosto/cartridge/scripts/helpers/nostoHelper').getNostoHelper();
+</isscript>
+<isprint value="${nostoHelper.getOrderTags(pdict.Order)}" encoding="off"/>
+``` 
+
+![image](https://user-images.githubusercontent.com/15191701/53885324-15315400-4026-11e9-9e79-3c3fabbe1086.png)
