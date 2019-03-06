@@ -1,3 +1,4 @@
+- [Installing](Installing)
 - [Implementing](Configuring)
     - [On SiteGenesis](Configuring)
     - [On SFRA](Configuring)
