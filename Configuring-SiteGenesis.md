@@ -1,7 +1,7 @@
 This document outlines adding the Nosto tagging into SiteGenesis store front. Below you can find a list of template files and a code snippet what to add to a specific template file. The paths for template files given below are based on SiteGenesis so you must make sure they to add the code snippets in their relevant cartridge.
 
 ### htmlhead.isml
-Adds the Nosto include script to all pages (html head). 
+Adds Nosto include script to all pages (html head). 
 
 Path: `SiteGenesis_core/cartridge/templates/default/components/header/htmlhead.isml`
 
@@ -26,7 +26,7 @@ Path: `SiteGenesis_core/cartridge/templates/default/content/home/pt_storefront.i
 ![image](https://user-images.githubusercontent.com/15191701/53884650-c636ef00-4024-11e9-9d15-83bf03982b3a.png)
 
 ### pt_cart.isml
-Adds the page type tagging to the cart page. 
+Adds page type tagging to the cart page. 
 
 Path: `SiteGenesis_core/cartridge/templates/default/checkout/cart/pt_cart.isml`
 
