@@ -1,8 +1,7 @@
 - [Installing](Installing)
-- [Implementing](Configuring)
+- [Configuring](Configuring)
     - [On SiteGenesis](Configuring)
     - [On SFRA](Configuring)
-- [Configuring](Configuring)
 - Features
     - [Variations (Configurable Products)](Variations-(Configurable-Products))
     - [Add to Cart  (Unsupported)](Add-to-Cart)](Supplier-Cost-&-Inventory-Level)
