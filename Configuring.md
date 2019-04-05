@@ -35,6 +35,8 @@ This preference contains product attributes and mapping to Nosto product tagging
 }
 ```
 
+Please not that if the product tagging is not appearing on product pages it is most likely due to a invalid product attribute mapping. Most common case is that some Nosto product attribute is mapped to a non-existent SFCC product attribute. 
+
 ## Nosto Brand Configuration (Category Level)
 This setting is used for configuring the brand for Nosto product tagging. In other words, which category should be used a product brand in Nosto recommendations. 
 
