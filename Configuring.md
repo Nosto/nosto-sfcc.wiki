@@ -27,15 +27,20 @@ You will map the locale to a Nosto script source in JSON format. Locale is the k
 #### Nosto Product attribute configuration
 This preference contains product attributes and mapping to Nosto product tagging. In practice the key is the field in Nosto product tagging and the value is corresponding field in Salesforce Commerce Cloud product object.    
 
+If the key is not a standard Nosto product tag the key and the value will be pushed into that custom fields. In the example mapping below `size` and the value of the size will be pushed into the custom fields.   
+
+For configurable products the same attribute mapping is applied for "main product" and variations.
+
 ```json
 {
   "description": "longDescription",
   "brand": "brand",
-  "rating_value": "custom.ratingValue"
+  "rating_value": "custom.ratingValue",
+  "size": "custom.size"
 }
 ```
 
-Please not that if the product tagging is not appearing on product pages it is most likely due to a invalid product attribute mapping. Most common case is that some Nosto product attribute is mapped to a non-existent SFCC product attribute. 
+Please not that if the product tagging is not appearing on product pages it is most likely due to invalid product attribute mapping. Most common case is that some Nosto product attribute is mapped to a non-existent SFCC product attribute. If a product attribute doesn't have value the it is omitted from the Nosto product tagging.     
 
 ## Nosto Brand Configuration (Category Level)
 This setting is used for configuring the brand for Nosto product tagging. In other words, which category should be used a product brand in Nosto recommendations. 
