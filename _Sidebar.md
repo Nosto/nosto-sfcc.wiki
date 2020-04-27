@@ -1,4 +1,0 @@
-- [Installing](Installing)
-- [Configuring](Configuring)
-    - [On SiteGenesis](Configuring-SiteGenesis)
-    - [On SFRA](Configuring-SFRA)

@@ -1,1 +1,1 @@
-Unfortunately, there is no way to restore your cart using a link.
+This wiki content has been moved to https://docs.nosto.com/salesforce

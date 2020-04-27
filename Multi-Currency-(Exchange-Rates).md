@@ -1,1 +1,1 @@
-Unfortunately, there is no multi-currency support in the cartridge. You storefront *must* be a single currency storefront.
+This wiki content has been moved to https://docs.nosto.com/salesforce
